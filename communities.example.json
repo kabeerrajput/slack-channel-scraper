@@ -1,0 +1,6 @@
+{
+    "My Workspace": {
+        "url": "https://app.slack.com/client/YOUR_WORKSPACE_ID/",
+        "channels": ["YOUR_CHANNEL_ID"]
+    }
+}

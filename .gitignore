@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.env
+
+# private config and scraped messages
+communities.json
+*_slack_messages.json
